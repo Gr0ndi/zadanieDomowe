@@ -1,13 +1,3 @@
-Witam,
-
-Przepraszam za opóźnienie w podesłaniu zadania. Z powodu mojego opóźnienie przedłużam termin oddania zadania do 13.12.2026 EOD.
-
-Tak jak mówiłem możecie używać narzędzi AI do rozwiązania zadania, musicie jednak rozumieć dlaczego coś znajduje się w kodzie i dlaczego jest to rozwiązane w taki a nie inny sposób - mogę was o to pytać jeśli będę miał jakieś wątpliwości.
-
-Rozwiązane zadanie wrzucacie na git (nich to będzie jeden projekt) i podsyłacie mi link tutaj (SUSZI). Chciałbym dostać cały katalog projektu tak jak wygląda on w intellij. Pliki txt i inne tego typu cuda nie będą akceptowane. W razie jakichkolwiek pytań jestem do Państwa dyspozycji.
-
-Treść zadania poniżej z małymi podpowiedziami:
-
 # Zadanie 1 - Stream API w Javie
 
 ## Cel zadania
